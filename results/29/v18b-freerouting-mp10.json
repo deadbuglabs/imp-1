@@ -1,0 +1,40 @@
+{
+  "schema": "imp1-sweep-result/1",
+  "run_number": 29,
+  "run_id": "46265438012",
+  "family": "v18b",
+  "variant": "freerouting-mp10",
+  "status": "blocked",
+  "reason": "placement gate: baseline has 26 clearance before any routing",
+  "v15_reference": {
+    "unconnected": 15,
+    "shorts": 0,
+    "clearance": 0
+  },
+  "verdict_vs_v15": "n/a",
+  "drc": null,
+  "baseline_drc": {
+    "unconnected": 31,
+    "clearance": 26,
+    "shorts": 0,
+    "total": 719,
+    "footprint_errors": 0,
+    "copper_edge_clearance": 136,
+    "courtyards_overlap": 36,
+    "drill_out_of_range": 15,
+    "hole_clearance": 8,
+    "hole_near_hole": 1,
+    "items_not_allowed": 31,
+    "lib_footprint_issues": 93,
+    "silk_edge_clearance": 27,
+    "silk_over_copper": 89,
+    "silk_overlap": 199,
+    "solder_mask_bridge": 5,
+    "track_dangling": 44,
+    "unconnected_items": 31,
+    "via_dangling": 9,
+    "unconnected_from": "header"
+  },
+  "board_md5": "e9b34e4b5b0c8f2acdc2fc195380eac5",
+  "finished_utc": "2026-11-29T13:04:43Z"
+}
