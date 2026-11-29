@@ -27,10 +27,10 @@ pio run
 - **U2F host interop is unverified** — the CTAP1/ECDSA engine compiles and
   is structurally complete; it has not yet been tested against a live host.
   It is the #1 bring-up verification item.
-- **The boards are not yet fabricated.** Main board v13 (wider
-  respin): 17 unconnected nets remain, with 0 clearance violations
-  and 0 shorts; the remaining 17 are accepted bodge wires, one frozen
-  net, and fence-proven items measured in the routing log. The NFC
+- **The boards are not yet fabricated.** Main board v18c-r4:
+  10 unconnected nets remain, with 0 clearance violations
+  and 0 shorts; the remaining 10 are the CC/CS, charge, SPI, USB
+  and pour-split pairs measured in the routing log. The NFC
   board is DRC-clean and the IR board's routing is done. Gate 3
   (PCB integrity) has not passed yet. This firmware is ready to
   flash the day a main board exists.
