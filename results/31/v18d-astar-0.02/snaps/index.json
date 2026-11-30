@@ -4,21 +4,24 @@
  "run_id": "46370493907",
  "family": "v18d",
  "variant": "astar-0.02",
- "latest_seq": 2,
- "pushed_seq": 2,
- "snap_count": 2,
+ "latest_seq": 5,
+ "pushed_seq": 5,
+ "snap_count": 5,
  "snaps": [
   "snap-0001.json",
-  "snap-0002.json"
+  "snap-0002.json",
+  "snap-0003.json",
+  "snap-0004.json",
+  "snap-0005.json"
  ],
- "links_landed": 11,
+ "links_landed": null,
  "progress": {
-  "nets_unified": 0,
-  "nets_sealed": 2,
-  "nets_remaining": 16,
+  "nets_unified": null,
+  "nets_sealed": null,
+  "nets_remaining": 18,
   "nets_total": 18
  },
- "unconnected_estimate": 18,
+ "unconnected_estimate": null,
  "drc": {
   "unconnected": 47,
   "clearance": 0,
@@ -39,5 +42,5 @@
   "unconnected_from": "header"
  },
  "drc_source": "driver-stage",
- "updated_utc": "2026-11-30T07:07:50Z"
+ "updated_utc": "2026-11-30T07:08:22Z"
 }
