@@ -1,0 +1,26 @@
+{
+  "schema": "imp1-sweep-result/1",
+  "run_number": 15,
+  "run_id": "46685812957",
+  "family": "v18a",
+  "variant": "S03",
+  "status": "blocked",
+  "reason": "rebuild-failed",
+  "v15_reference": {
+    "unconnected": 15,
+    "shorts": 0,
+    "clearance": 0
+  },
+  "verdict_vs_v15": "n/a",
+  "drc": null,
+  "baseline_drc": null,
+  "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+  "finished_utc": "2026-12-01T16:15:39Z",
+  "cell_state": {
+    "chunks": 0,
+    "stall": 0,
+    "done_phases": [],
+    "resume_from": "state chunk 0",
+    "checkpoint_ref": "results/v18a/S03-state.json"
+  }
+}
