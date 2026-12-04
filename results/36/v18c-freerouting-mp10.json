@@ -1,0 +1,53 @@
+{
+  "schema": "imp1-sweep-result/1",
+  "run_number": 36,
+  "run_id": "47313232008",
+  "family": "v18c",
+  "variant": "freerouting-mp10",
+  "status": "done",
+  "reason": "routed to 13 unconnected (v15 is 15)",
+  "v15_reference": {
+    "unconnected": 15,
+    "shorts": 0,
+    "clearance": 0
+  },
+  "verdict_vs_v15": "beat",
+  "drc": {
+    "unconnected": 13,
+    "clearance": 0,
+    "shorts": 0,
+    "total": 431,
+    "footprint_errors": 0,
+    "courtyards_overlap": 17,
+    "hole_clearance": 4,
+    "items_not_allowed": 33,
+    "lib_footprint_issues": 93,
+    "silk_edge_clearance": 28,
+    "silk_over_copper": 61,
+    "silk_overlap": 161,
+    "track_dangling": 25,
+    "unconnected_items": 13,
+    "via_dangling": 9,
+    "unconnected_from": "header"
+  },
+  "baseline_drc": {
+    "unconnected": 13,
+    "clearance": 0,
+    "shorts": 0,
+    "total": 431,
+    "footprint_errors": 0,
+    "courtyards_overlap": 17,
+    "hole_clearance": 4,
+    "items_not_allowed": 33,
+    "lib_footprint_issues": 93,
+    "silk_edge_clearance": 28,
+    "silk_over_copper": 61,
+    "silk_overlap": 161,
+    "track_dangling": 25,
+    "unconnected_items": 13,
+    "via_dangling": 9,
+    "unconnected_from": "header"
+  },
+  "board_md5": "b1458fb2de5f0d502fe43466e1c49591",
+  "finished_utc": "2026-12-04T10:13:26Z"
+}
