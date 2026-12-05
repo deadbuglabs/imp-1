@@ -4,13 +4,14 @@
  "run_id": "47490424411",
  "family": "v18a",
  "variant": "astar-0.09",
- "latest_seq": 3,
- "pushed_seq": 3,
- "snap_count": 3,
+ "latest_seq": 4,
+ "pushed_seq": 4,
+ "snap_count": 4,
  "snaps": [
   "snap-0001.json",
   "snap-0002.json",
-  "snap-0003.json"
+  "snap-0003.json",
+  "snap-0004.json"
  ],
  "links_landed": 72,
  "progress": {
@@ -21,8 +22,8 @@
  },
  "unconnected_estimate": 18,
  "drc": {
-  "unconnected": 72,
-  "clearance": 0,
+  "unconnected": 58,
+  "clearance": 1,
   "shorts": 0,
   "total": 504,
   "footprint_errors": 0,
@@ -33,11 +34,11 @@
   "silk_edge_clearance": 27,
   "silk_over_copper": 76,
   "silk_overlap": 199,
-  "track_dangling": 38,
-  "unconnected_items": 72,
+  "track_dangling": 37,
+  "unconnected_items": 58,
   "via_dangling": 9,
   "unconnected_from": "header"
  },
  "drc_source": "driver-stage",
- "updated_utc": "2026-12-05T07:10:18Z"
+ "updated_utc": "2026-12-05T07:35:21Z"
 }
