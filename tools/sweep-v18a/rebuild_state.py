@@ -33,7 +33,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.normpath(os.path.join(HERE, '..', 'v18a')))
+sys.path.insert(0, os.path.normpath(os.path.join(HERE, '..', 'sweep', 'v18a')))
 
 
 def _path(entry):
@@ -60,7 +60,7 @@ def main():
             shutil.copyfile(src, os.path.splitext(out_board)[0] + sib)
 
     import_ses = os.path.join(HERE, 'import_ses.py')
-    apply_plan = os.path.normpath(os.path.join(HERE, '..', 'v18a', 'apply_plan.py'))
+    apply_plan = os.path.normpath(os.path.join(HERE, '..', 'sweep', 'v18a', 'apply_plan.py'))
 
     for entry in state.get('ses_files', []):
         ses = os.path.join(root, _path(entry))
