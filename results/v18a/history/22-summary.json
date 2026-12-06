@@ -1,0 +1,378 @@
+{
+  "schema": "imp1-sweep-summary/1",
+  "family": "v18a",
+  "board": "imp1_main_v18a",
+  "run_number": 22,
+  "run_id": "47594244908",
+  "v15_reference": {
+    "unconnected": 15,
+    "shorts": 0,
+    "clearance": 0
+  },
+  "jobs": [
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S01",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:08Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S01-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S02",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:04Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S02-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S03",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:40:58Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S03-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S04",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:40:52Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "A-power"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S04-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S05",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:11Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "C-signals"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S05-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S06",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:12Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "A-power"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S06-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S07",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:40:59Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "C-signals"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S07-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S08",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:40:50Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "A-power",
+          "B-cage",
+          "C-signals",
+          "D-pours"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S08-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S09",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:40:45Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "C-signals"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S09-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S10",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:20Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "E-exits"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S10-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S11",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:17Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "E-exits"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S11-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S12",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:25Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "A-finish"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S12-state.json"
+      }
+    },
+    {
+      "schema": "imp1-sweep-result/1",
+      "run_number": 22,
+      "run_id": "47594244908",
+      "family": "v18a",
+      "variant": "S13",
+      "status": "blocked",
+      "reason": "rebuild-failed",
+      "v15_reference": {
+        "unconnected": 15,
+        "shorts": 0,
+        "clearance": 0
+      },
+      "verdict_vs_v15": "n/a",
+      "drc": null,
+      "baseline_drc": null,
+      "board_md5": "bd18c8ff57ac31ce20f498a25c34bdc3",
+      "finished_utc": "2026-12-06T01:41:22Z",
+      "cell_state": {
+        "chunks": 0,
+        "stall": 0,
+        "done_phases": [
+          "D-pours-first",
+          "A-power"
+        ],
+        "resume_from": "state chunk 0",
+        "checkpoint_ref": "results/v18a/S13-state.json"
+      }
+    }
+  ],
+  "beat_v15": [],
+  "gate3_pass": false
+}
