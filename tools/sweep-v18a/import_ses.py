@@ -7,7 +7,7 @@ repo-relative (this file's ../v18a dir, where blib.py lives) instead of the
 absolute workspace path. No absolute paths remain.
 Usage: import_ses.py <board> <ses> ; saves board in place."""
 import sys, os, re
-sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'v18a')))
+sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sweep', 'v18a')))
 import blib, pcbnew
 
 board_path, ses_path = sys.argv[1], sys.argv[2]
