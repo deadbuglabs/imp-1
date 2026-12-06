@@ -4,7 +4,7 @@ import sys, os, json, re, math
 # repo-relative (this file's ../v18a dir, where blib.py lives) instead of
 # the absolute workspace path. No absolute paths remain. blib's PITCH/CLR/
 # VIA constants are unchanged: PITCH 0.05, CLR 0.20, via 0.6/0.3.
-sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'v18a')))
+sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sweep', 'v18a')))
 import pcbnew, blib
 from scipy import ndimage
 
