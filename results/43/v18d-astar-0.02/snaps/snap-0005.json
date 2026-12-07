@@ -1,0 +1,416 @@
+{
+ "schema": "imp1-sweep-snap/1",
+ "run_number": 43,
+ "run_id": "47768257237",
+ "family": "v18d",
+ "variant": "astar-0.02",
+ "seq": 5,
+ "t_utc": "2026-12-07T07:08:11Z",
+ "net": "IR_RX_OUT",
+ "net_unified": null,
+ "links_landed": null,
+ "tracks_new": [
+  {
+   "net": "A9_PWR",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     31.9,
+     14.45
+    ],
+    [
+     31.75,
+     14.45
+    ]
+   ]
+  },
+  {
+   "net": "A9_PWR",
+   "layer": "In1_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     31.75,
+     14.45
+    ],
+    [
+     31.75,
+     14.25
+    ]
+   ]
+  },
+  {
+   "net": "GND",
+   "layer": "B_Cu",
+   "w": 0.3,
+   "pts": [
+    [
+     52.555,
+     1.6
+    ],
+    [
+     51.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "net": "GND",
+   "layer": "F_Cu",
+   "w": 0.3,
+   "pts": [
+    [
+     51.0,
+     1.6
+    ],
+    [
+     51.0,
+     3.2
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     104.18,
+     10.25
+    ],
+    [
+     105.03,
+     10.25
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     105.03,
+     10.25
+    ],
+    [
+     105.03,
+     9.25
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     105.03,
+     9.25
+    ],
+    [
+     104.18,
+     9.25
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     97.9375,
+     17.35
+    ],
+    [
+     98.72,
+     17.68
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     98.72,
+     17.68
+    ],
+    [
+     105.03,
+     10.25
+    ]
+   ]
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     105.03,
+     10.25
+    ],
+    [
+     104.18,
+     10.25
+    ]
+   ]
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     104.18,
+     10.75
+    ],
+    [
+     105.03,
+     10.75
+    ]
+   ]
+  },
+  {
+   "net": "USB_DP",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     105.03,
+     10.75
+    ],
+    [
+     105.03,
+     9.75
+    ]
+   ]
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     105.03,
+     9.75
+    ],
+    [
+     104.18,
+     9.75
+    ]
+   ]
+  },
+  {
+   "net": "BAL_E",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     58.985,
+     9.5
+    ],
+    [
+     59.84,
+     9.5
+    ]
+   ]
+  },
+  {
+   "net": "BAL_E",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     59.84,
+     9.5
+    ],
+    [
+     61.81,
+     7.72
+    ]
+   ]
+  },
+  {
+   "net": "BAL_E",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     61.81,
+     7.72
+    ],
+    [
+     62.41,
+     7.12
+    ]
+   ]
+  },
+  {
+   "net": "IR_RX_OUT",
+   "layer": "In2_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     34.0,
+     56.5
+    ],
+    [
+     74.16,
+     56.5
+    ]
+   ]
+  },
+  {
+   "net": "IR_RX_OUT",
+   "layer": "F_Cu",
+   "w": 0.25,
+   "pts": [
+    [
+     74.16,
+     56.5
+    ],
+    [
+     74.16,
+     58.5
+    ]
+   ]
+  }
+ ],
+ "vias_new": [
+  {
+   "net": "A9_PWR",
+   "at": [
+    31.75,
+    14.45
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "GND",
+   "at": [
+    51.0,
+    1.6
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DN",
+   "at": [
+    105.03,
+    10.25
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DN",
+   "at": [
+    105.03,
+    9.25
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DN",
+   "at": [
+    98.72,
+    17.68
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DN",
+   "at": [
+    105.03,
+    10.25
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DP",
+   "at": [
+    105.03,
+    10.75
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "USB_DP",
+   "at": [
+    105.03,
+    9.75
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "BAL_E",
+   "at": [
+    59.84,
+    9.5
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "BAL_E",
+   "at": [
+    61.81,
+    7.72
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "IR_RX_OUT",
+   "at": [
+    74.16,
+    56.5
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  }
+ ],
+ "delete_new": [],
+ "delete_vias_new": [],
+ "plan_tracks": 18,
+ "plan_vias": 11,
+ "progress": {
+  "nets_unified": null,
+  "nets_sealed": null,
+  "nets_remaining": 18,
+  "nets_total": 18
+ },
+ "unconnected_estimate": null,
+ "drc": {
+  "unconnected": 47,
+  "clearance": 0,
+  "shorts": 0,
+  "total": 486,
+  "footprint_errors": 0,
+  "courtyards_overlap": 32,
+  "hole_clearance": 4,
+  "holes_co_located": 2,
+  "items_not_allowed": 30,
+  "lib_footprint_issues": 93,
+  "silk_edge_clearance": 22,
+  "silk_over_copper": 76,
+  "silk_overlap": 199,
+  "track_dangling": 20,
+  "unconnected_items": 47,
+  "via_dangling": 8,
+  "unconnected_from": "header"
+ },
+ "drc_source": "driver-stage"
+}
