@@ -4,26 +4,27 @@
  "run_id": "47923889690",
  "family": "v18a",
  "variant": "astar-0.09",
- "latest_seq": 2,
- "pushed_seq": 2,
- "snap_count": 2,
+ "latest_seq": 3,
+ "pushed_seq": 3,
+ "snap_count": 3,
  "snaps": [
   "snap-0001.json",
-  "snap-0002.json"
+  "snap-0002.json",
+  "snap-0003.json"
  ],
- "links_landed": 26,
+ "links_landed": 53,
  "progress": {
-  "nets_unified": 8,
-  "nets_sealed": 3,
-  "nets_remaining": 41,
+  "nets_unified": 19,
+  "nets_sealed": 9,
+  "nets_remaining": 24,
   "nets_total": 52
  },
- "unconnected_estimate": 44,
+ "unconnected_estimate": 33,
  "drc": {
-  "unconnected": 115,
+  "unconnected": 89,
   "clearance": 0,
   "shorts": 0,
-  "total": 517,
+  "total": 515,
   "footprint_errors": 0,
   "courtyards_overlap": 27,
   "hole_clearance": 4,
@@ -32,11 +33,11 @@
   "silk_edge_clearance": 27,
   "silk_over_copper": 76,
   "silk_overlap": 199,
-  "track_dangling": 51,
-  "unconnected_items": 115,
+  "track_dangling": 49,
+  "unconnected_items": 89,
   "via_dangling": 9,
   "unconnected_from": "header"
  },
  "drc_source": "driver-stage",
- "updated_utc": "2026-12-07T21:38:18Z"
+ "updated_utc": "2026-12-07T21:46:47Z"
 }
