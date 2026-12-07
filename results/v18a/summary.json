@@ -2,8 +2,8 @@
   "schema": "imp1-sweep-summary/1",
   "family": "v18a",
   "board": "imp1_main_v18a",
-  "run_number": 23,
-  "run_id": "47654821217",
+  "run_number": 26,
+  "run_id": "47927256514",
   "v15_reference": {
     "unconnected": 15,
     "shorts": 0,
@@ -12,12 +12,12 @@
   "jobs": [
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S01",
-      "status": "done",
-      "reason": "fr-chunk-failed chunks=1 unc=65 stall=0",
+      "status": "blocked",
+      "reason": "baseline-shorts-clearance unc=65 shorts=0 clr=8",
       "v15_reference": {
         "unconnected": 15,
         "shorts": 0,
@@ -43,41 +43,41 @@
         "unconnected_from": "header"
       },
       "baseline_drc": {
-        "unconnected": 146,
-        "clearance": 0,
+        "unconnected": 65,
+        "clearance": 8,
         "shorts": 0,
-        "total": 525,
+        "total": 646,
         "footprint_errors": 0,
         "courtyards_overlap": 27,
         "hole_clearance": 4,
-        "items_not_allowed": 31,
+        "holes_co_located": 160,
+        "items_not_allowed": 34,
         "lib_footprint_issues": 93,
         "silk_edge_clearance": 27,
         "silk_over_copper": 76,
         "silk_overlap": 199,
-        "track_dangling": 59,
-        "unconnected_items": 146,
-        "via_dangling": 9,
+        "track_dangling": 18,
+        "unconnected_items": 65,
         "unconnected_from": "header"
       },
-      "board_md5": "6d79f96af7b8399cbd58519658b94952",
-      "finished_utc": "2026-12-06T13:36:47Z",
+      "board_md5": "3807895d5cfa921c7fc3324fe9596dec",
+      "finished_utc": "2026-12-07T21:51:28Z",
       "cell_state": {
         "chunks": 1,
         "stall": 0,
         "done_phases": [],
-        "resume_from": "state chunk 0",
+        "resume_from": "state chunk 1",
         "checkpoint_ref": "results/v18a/S01-state.json"
       }
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S02",
-      "status": "done",
-      "reason": "fr-chunk-failed chunks=1 unc=65 stall=0",
+      "status": "blocked",
+      "reason": "baseline-shorts-clearance unc=65 shorts=0 clr=8",
       "v15_reference": {
         "unconnected": 15,
         "shorts": 0,
@@ -103,41 +103,41 @@
         "unconnected_from": "header"
       },
       "baseline_drc": {
-        "unconnected": 146,
-        "clearance": 0,
+        "unconnected": 65,
+        "clearance": 8,
         "shorts": 0,
-        "total": 525,
+        "total": 646,
         "footprint_errors": 0,
         "courtyards_overlap": 27,
         "hole_clearance": 4,
-        "items_not_allowed": 31,
+        "holes_co_located": 160,
+        "items_not_allowed": 34,
         "lib_footprint_issues": 93,
         "silk_edge_clearance": 27,
         "silk_over_copper": 76,
         "silk_overlap": 199,
-        "track_dangling": 59,
-        "unconnected_items": 146,
-        "via_dangling": 9,
+        "track_dangling": 18,
+        "unconnected_items": 65,
         "unconnected_from": "header"
       },
-      "board_md5": "006a3b3d14442d8e0e1a300be8518b6d",
-      "finished_utc": "2026-12-06T13:37:06Z",
+      "board_md5": "c4b95b8934c91df044ea5d2c13ecc9e8",
+      "finished_utc": "2026-12-07T21:56:48Z",
       "cell_state": {
         "chunks": 1,
         "stall": 0,
         "done_phases": [],
-        "resume_from": "state chunk 0",
+        "resume_from": "state chunk 1",
         "checkpoint_ref": "results/v18a/S02-state.json"
       }
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S03",
-      "status": "done",
-      "reason": "fr-chunk-failed chunks=1 unc=65 stall=0",
+      "status": "blocked",
+      "reason": "baseline-shorts-clearance unc=65 shorts=0 clr=8",
       "v15_reference": {
         "unconnected": 15,
         "shorts": 0,
@@ -163,37 +163,37 @@
         "unconnected_from": "header"
       },
       "baseline_drc": {
-        "unconnected": 146,
-        "clearance": 0,
+        "unconnected": 65,
+        "clearance": 8,
         "shorts": 0,
-        "total": 525,
+        "total": 646,
         "footprint_errors": 0,
         "courtyards_overlap": 27,
         "hole_clearance": 4,
-        "items_not_allowed": 31,
+        "holes_co_located": 160,
+        "items_not_allowed": 34,
         "lib_footprint_issues": 93,
         "silk_edge_clearance": 27,
         "silk_over_copper": 76,
         "silk_overlap": 199,
-        "track_dangling": 59,
-        "unconnected_items": 146,
-        "via_dangling": 9,
+        "track_dangling": 18,
+        "unconnected_items": 65,
         "unconnected_from": "header"
       },
-      "board_md5": "1bd7d379018732d10f4a91b76834f9ad",
-      "finished_utc": "2026-12-06T13:36:57Z",
+      "board_md5": "7c9331d2e1be529694d9b98298fc13f2",
+      "finished_utc": "2026-12-07T21:50:35Z",
       "cell_state": {
         "chunks": 1,
         "stall": 0,
         "done_phases": [],
-        "resume_from": "state chunk 0",
+        "resume_from": "state chunk 1",
         "checkpoint_ref": "results/v18a/S03-state.json"
       }
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S04",
       "status": "blocked",
@@ -240,8 +240,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "4cc68b9992e06eb8d961a4ba5bc03c60",
-      "finished_utc": "2026-12-06T13:25:57Z",
+      "board_md5": "86677358e08337850eeb664209f6456a",
+      "finished_utc": "2026-12-07T21:54:42Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -254,8 +254,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S05",
       "status": "blocked",
@@ -302,8 +302,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "622723e7458ff41530690cdc3d616394",
-      "finished_utc": "2026-12-06T13:25:50Z",
+      "board_md5": "9f6478323acb8a81f711b964a6ace9f0",
+      "finished_utc": "2026-12-07T21:50:45Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -316,8 +316,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S06",
       "status": "blocked",
@@ -364,8 +364,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "7366cf8c8cc82ecfd64f4a7e2e9fbd77",
-      "finished_utc": "2026-12-06T13:25:36Z",
+      "board_md5": "e1f67769ff4b86283d44452a732add0f",
+      "finished_utc": "2026-12-07T21:51:27Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -378,8 +378,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S07",
       "status": "blocked",
@@ -426,8 +426,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "abafac4b08c9e3a2fd2ad8e362264fe3",
-      "finished_utc": "2026-12-06T13:25:35Z",
+      "board_md5": "b3f2655769a257fc9785784360631e29",
+      "finished_utc": "2026-12-07T21:52:03Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -440,8 +440,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S08",
       "status": "done",
@@ -488,8 +488,8 @@
         "via_dangling": 8,
         "unconnected_from": "header"
       },
-      "board_md5": "1650c0d65f35753113fa363045206c5b",
-      "finished_utc": "2026-12-06T13:25:46Z",
+      "board_md5": "eca1f6fab210dd169906cfaac8372bea",
+      "finished_utc": "2026-12-07T21:51:25Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -505,8 +505,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S09",
       "status": "blocked",
@@ -553,8 +553,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "4172311e20797c8c03f7025d3edb4649",
-      "finished_utc": "2026-12-06T13:25:42Z",
+      "board_md5": "876172315b4586199b037d38bc21c1b6",
+      "finished_utc": "2026-12-07T21:51:07Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -567,8 +567,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S10",
       "status": "blocked",
@@ -615,8 +615,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "cdcce8b84b2cebb8a9e4e4efbb3cdc94",
-      "finished_utc": "2026-12-06T13:26:04Z",
+      "board_md5": "ec46b083f175f7ed706d96e87c0ac12d",
+      "finished_utc": "2026-12-07T21:51:22Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -629,8 +629,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S11",
       "status": "blocked",
@@ -677,8 +677,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "8ebb897647172e91f0caf7c9eb3f8a04",
-      "finished_utc": "2026-12-06T13:25:32Z",
+      "board_md5": "ca4ed1b910fef5ef7272f1c4dac93140",
+      "finished_utc": "2026-12-07T21:51:26Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -691,8 +691,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S12",
       "status": "blocked",
@@ -739,8 +739,8 @@
         "via_dangling": 9,
         "unconnected_from": "header"
       },
-      "board_md5": "38dc3fcae6aaffa161b8b72b02bf6854",
-      "finished_utc": "2026-12-06T13:25:43Z",
+      "board_md5": "f80f374905233a51c0979ec72fb0591d",
+      "finished_utc": "2026-12-07T21:51:02Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
@@ -753,8 +753,8 @@
     },
     {
       "schema": "imp1-sweep-result/1",
-      "run_number": 23,
-      "run_id": "47654821217",
+      "run_number": 26,
+      "run_id": "47927256514",
       "family": "v18a",
       "variant": "S13",
       "status": "blocked",
@@ -801,8 +801,8 @@
         "via_dangling": 8,
         "unconnected_from": "header"
       },
-      "board_md5": "8704287ceabcec4af64fd88d5e26d1e3",
-      "finished_utc": "2026-12-06T13:26:06Z",
+      "board_md5": "6992586bf49a7de815e22ddfb53b3655",
+      "finished_utc": "2026-12-07T21:50:39Z",
       "cell_state": {
         "chunks": 0,
         "stall": 0,
