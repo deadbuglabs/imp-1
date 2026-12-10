@@ -1,0 +1,24 @@
+{
+ "schema": "imp1-sweep-snap-index/1",
+ "run_number": 48,
+ "run_id": "48458008250",
+ "family": "v18a",
+ "variant": "astar-0.05",
+ "latest_seq": 1,
+ "pushed_seq": 1,
+ "snap_count": 1,
+ "snaps": [
+  "snap-0001.json"
+ ],
+ "links_landed": 26,
+ "progress": {
+  "nets_unified": 8,
+  "nets_sealed": 3,
+  "nets_remaining": 41,
+  "nets_total": 52
+ },
+ "unconnected_estimate": 44,
+ "drc": null,
+ "drc_source": null,
+ "updated_utc": "2026-12-10T02:42:37Z"
+}
