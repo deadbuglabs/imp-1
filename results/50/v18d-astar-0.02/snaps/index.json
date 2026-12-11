@@ -4,11 +4,12 @@
  "run_id": "48759533212",
  "family": "v18d",
  "variant": "astar-0.02",
- "latest_seq": 1,
- "pushed_seq": 1,
- "snap_count": 1,
+ "latest_seq": 2,
+ "pushed_seq": 2,
+ "snap_count": 2,
  "snaps": [
-  "snap-0001.json"
+  "snap-0001.json",
+  "snap-0002.json"
  ],
  "links_landed": null,
  "progress": {
@@ -38,5 +39,5 @@
   "unconnected_from": "header"
  },
  "drc_source": "driver-stage",
- "updated_utc": "2026-12-11T10:03:15Z"
+ "updated_utc": "2026-12-11T10:08:17Z"
 }
