@@ -1,0 +1,189 @@
+{
+ "schema": "imp1-sweep-snap/1",
+ "run_number": 51,
+ "run_id": "48936249287",
+ "family": "v18d",
+ "variant": "astar-0.02",
+ "seq": 7,
+ "t_utc": "2026-12-12T05:39:48Z",
+ "net": "SPI_MISO",
+ "net_unified": false,
+ "links_landed": 2,
+ "tracks_new": [
+  {
+   "net": "SPI_MISO",
+   "layer": "F_Cu",
+   "pts": [
+    [
+     50.15,
+     14.15
+    ],
+    [
+     50.15,
+     14.25
+    ]
+   ],
+   "w": 0.25
+  },
+  {
+   "net": "SPI_MISO",
+   "layer": "In1_Cu",
+   "pts": [
+    [
+     50.15,
+     14.25
+    ],
+    [
+     49.8,
+     16.7
+    ],
+    [
+     48.2,
+     16.85
+    ],
+    [
+     45.9,
+     16.7
+    ],
+    [
+     40.45,
+     17.35
+    ]
+   ],
+   "w": 0.25
+  },
+  {
+   "net": "SPI_MISO",
+   "layer": "In2_Cu",
+   "pts": [
+    [
+     40.45,
+     17.35
+    ],
+    [
+     38.85,
+     17.25
+    ],
+    [
+     35.9,
+     19.0
+    ],
+    [
+     35.8,
+     19.05
+    ],
+    [
+     35.75,
+     19.1
+    ],
+    [
+     35.65,
+     19.2
+    ],
+    [
+     35.6,
+     19.4
+    ],
+    [
+     35.6,
+     41.6
+    ]
+   ],
+   "w": 0.25
+  },
+  {
+   "net": "SPI_MISO",
+   "layer": "F_Cu",
+   "pts": [
+    [
+     28.75,
+     28.25
+    ],
+    [
+     27.65,
+     28.95
+    ]
+   ],
+   "w": 0.25
+  },
+  {
+   "net": "SPI_MISO",
+   "layer": "In1_Cu",
+   "pts": [
+    [
+     27.65,
+     28.95
+    ],
+    [
+     20.0,
+     37.9
+    ],
+    [
+     18.35,
+     40.4
+    ]
+   ],
+   "w": 0.25
+  }
+ ],
+ "vias_new": [
+  {
+   "net": "SPI_MISO",
+   "at": [
+    50.15,
+    14.25
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "SPI_MISO",
+   "at": [
+    40.45,
+    17.35
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  },
+  {
+   "net": "SPI_MISO",
+   "at": [
+    27.65,
+    28.95
+   ],
+   "dia": 0.6,
+   "drill": 0.3
+  }
+ ],
+ "delete_new": [],
+ "delete_vias_new": [],
+ "plan_tracks": 5,
+ "plan_vias": 3,
+ "progress": {
+  "nets_unified": 0,
+  "nets_sealed": 12,
+  "nets_remaining": 6,
+  "nets_total": 18
+ },
+ "unconnected_estimate": 18,
+ "drc": {
+  "unconnected": 47,
+  "clearance": 2,
+  "shorts": 0,
+  "total": 487,
+  "footprint_errors": 0,
+  "courtyards_overlap": 32,
+  "hole_clearance": 4,
+  "holes_co_located": 2,
+  "items_not_allowed": 30,
+  "lib_footprint_issues": 93,
+  "silk_edge_clearance": 22,
+  "silk_over_copper": 76,
+  "silk_overlap": 199,
+  "track_dangling": 19,
+  "unconnected_items": 47,
+  "via_dangling": 8,
+  "unconnected_from": "header"
+ },
+ "drc_source": "driver-stage"
+}
