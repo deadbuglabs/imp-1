@@ -1,8 +1,8 @@
 {
   "schema": "imp2-sweep-summary/1",
   "board": "imp2",
-  "run_number": 45,
-  "run_id": "50113786535",
+  "run_number": 46,
+  "run_id": "50181284602",
   "reference": {
     "unconnected": 134,
     "shorts": 0,
@@ -12,8 +12,8 @@
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2a",
       "variant": "fr-mp1",
       "status": "done",
@@ -57,14 +57,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "675db74f577dcae21970a2826b6a6ef5",
-      "finished_utc": "2026-12-17T17:28:42Z"
+      "board_md5": "3370547e43854d237c4ce662b34ea348",
+      "finished_utc": "2026-12-17T23:17:26Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2a",
       "variant": "fr-mp3",
       "status": "done",
@@ -108,40 +108,39 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "1e8af74db63d3764d825a3d9881d3e08",
-      "finished_utc": "2026-12-17T17:30:00Z"
+      "board_md5": "432e078a1897f34979ee2936795eb2af",
+      "finished_utc": "2026-12-17T23:19:54Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2a",
       "variant": "fr-mp3-edge",
       "status": "done",
-      "reason": "routed to 121 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2a (U7-first): targeted escape stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
+      "reason": "routed to 139 unconnected, clearance 12, did not beat reference (134/0/12) [driver: family i2a (U7-first): targeted escape stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
       "reference": {
         "unconnected": 134,
         "shorts": 0,
         "clearance": 12
       },
-      "verdict_vs_reference": "beat",
+      "verdict_vs_reference": "no-beat",
       "drc": {
-        "unconnected": 121,
+        "unconnected": 139,
         "clearance": 12,
         "shorts": 0,
-        "total": 413,
+        "total": 411,
         "footprint_errors": 0,
-        "copper_edge_clearance": 6,
+        "copper_edge_clearance": 9,
         "drill_out_of_range": 12,
         "hole_clearance": 1,
         "lib_footprint_issues": 143,
         "silk_edge_clearance": 10,
         "silk_over_copper": 81,
         "silk_overlap": 108,
-        "starved_thermal": 34,
-        "track_dangling": 6,
-        "unconnected_items": 121,
+        "starved_thermal": 35,
+        "unconnected_items": 139,
         "unconnected_from": "header"
       },
       "baseline_drc": {
@@ -160,14 +159,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "89b2139b4072d18d6e154adda13cd904",
-      "finished_utc": "2026-12-17T17:30:34Z"
+      "board_md5": "9286371d0526a46880383a1b24eafd5a",
+      "finished_utc": "2026-12-17T23:20:13Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2a",
       "variant": "fr-mp3-finevia",
       "status": "done",
@@ -211,14 +210,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "f23d3d383c587b49b95224aa0e2fcca9",
-      "finished_utc": "2026-12-17T17:31:50Z"
+      "board_md5": "eba3f73b37ea97adcd19538e1dc04719",
+      "finished_utc": "2026-12-17T23:21:17Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2b",
       "variant": "fr-mp1",
       "status": "done",
@@ -262,14 +261,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "02e4b266c0ffe0cc333a0e0c589da35e",
-      "finished_utc": "2026-12-17T17:28:34Z"
+      "board_md5": "0a15f22d6382d629fe6bc2e9320782b1",
+      "finished_utc": "2026-12-17T23:17:29Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2b",
       "variant": "fr-mp3",
       "status": "done",
@@ -313,18 +312,18 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "7229a8222764b157350f7c42d12166d5",
-      "finished_utc": "2026-12-17T17:30:38Z"
+      "board_md5": "6f369ec706589fdc7415da03bab79e23",
+      "finished_utc": "2026-12-17T23:18:46Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2b",
       "variant": "fr-mp3-edge",
       "status": "done",
-      "reason": "routed to 125 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2b (U12-field-first): targeted escape stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
+      "reason": "routed to 130 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2b (U12-field-first): targeted escape stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
       "reference": {
         "unconnected": 134,
         "shorts": 0,
@@ -332,7 +331,7 @@
       },
       "verdict_vs_reference": "beat",
       "drc": {
-        "unconnected": 125,
+        "unconnected": 130,
         "clearance": 12,
         "shorts": 0,
         "total": 421,
@@ -345,7 +344,7 @@
         "silk_over_copper": 81,
         "silk_overlap": 108,
         "starved_thermal": 42,
-        "unconnected_items": 125,
+        "unconnected_items": 130,
         "unconnected_from": "header"
       },
       "baseline_drc": {
@@ -364,14 +363,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "3f6a63f68f0ef190d96f87ca0a0788b7",
-      "finished_utc": "2026-12-17T17:31:03Z"
+      "board_md5": "b1db9a80f92f98bb7d442a61c0bdf3ef",
+      "finished_utc": "2026-12-17T23:20:00Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2b",
       "variant": "fr-mp3-finevia",
       "status": "done",
@@ -415,14 +414,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "724c3d205461bbd524ab46a19c346b49",
-      "finished_utc": "2026-12-17T17:32:10Z"
+      "board_md5": "df3e3631ae0b4f90b10e37f14906195d",
+      "finished_utc": "2026-12-17T23:21:21Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2c",
       "variant": "fr-mp1",
       "status": "done",
@@ -466,14 +465,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "d123f49965f8070c8b7cc52cb7a2d3ec",
-      "finished_utc": "2026-12-17T17:29:18Z"
+      "board_md5": "cc157892d9992ff75c9775bb11a59ba7",
+      "finished_utc": "2026-12-17T23:18:10Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2c",
       "variant": "fr-mp3",
       "status": "done",
@@ -517,18 +516,18 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "5f87a2700672f3efc2d89de733ae5356",
-      "finished_utc": "2026-12-17T17:31:09Z"
+      "board_md5": "ea99c776efdc82d7b5fb3a7a6aa6602d",
+      "finished_utc": "2026-12-17T23:19:54Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2c",
       "variant": "fr-mp3-edge",
       "status": "done",
-      "reason": "routed to 125 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2c (power-first): targeted power stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
+      "reason": "routed to 124 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2c (power-first): targeted power stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
       "reference": {
         "unconnected": 134,
         "shorts": 0,
@@ -536,10 +535,10 @@
       },
       "verdict_vs_reference": "beat",
       "drc": {
-        "unconnected": 125,
+        "unconnected": 124,
         "clearance": 12,
         "shorts": 0,
-        "total": 421,
+        "total": 414,
         "footprint_errors": 0,
         "copper_edge_clearance": 12,
         "drill_out_of_range": 12,
@@ -548,8 +547,8 @@
         "silk_edge_clearance": 10,
         "silk_over_copper": 81,
         "silk_overlap": 108,
-        "starved_thermal": 42,
-        "unconnected_items": 125,
+        "starved_thermal": 35,
+        "unconnected_items": 124,
         "unconnected_from": "header"
       },
       "baseline_drc": {
@@ -568,14 +567,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "241765562a8d886c427511c932b947b9",
-      "finished_utc": "2026-12-17T17:30:39Z"
+      "board_md5": "3af7b6f4e912d7e494ad6a45cbdcb899",
+      "finished_utc": "2026-12-17T23:20:46Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2c",
       "variant": "fr-mp3-finevia",
       "status": "done",
@@ -619,14 +618,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "db4781acbab14eee25b7a42be681a3ee",
-      "finished_utc": "2026-12-17T17:31:42Z"
+      "board_md5": "88ad03ef6c36dd025b74585a68a3031b",
+      "finished_utc": "2026-12-17T23:19:10Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2d",
       "variant": "fr-mp1",
       "status": "done",
@@ -670,14 +669,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "60527bf826bcad2511dac2398cde255b",
-      "finished_utc": "2026-12-17T17:29:07Z"
+      "board_md5": "6d3417545fb1130d8b91f21f3dad89c6",
+      "finished_utc": "2026-12-17T23:17:49Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2d",
       "variant": "fr-mp3",
       "status": "done",
@@ -721,18 +720,18 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "16e5165421abf77cd21bb3795e07df49",
-      "finished_utc": "2026-12-17T17:30:49Z"
+      "board_md5": "6c25789b4e98cb4ecdc1ba0275f83f13",
+      "finished_utc": "2026-12-17T23:20:05Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2d",
       "variant": "fr-mp3-edge",
       "status": "done",
-      "reason": "routed to 119 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2d (case-first): targeted outline/mounting stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
+      "reason": "routed to 115 unconnected, clearance 12 (reference is 134/0/12) [driver: family i2d (case-first): targeted outline/mounting stage not yet implemented; control FR stage only edge-keepout did NOT propagate to DSN (keepouts 28 before and after); ran as plain mp3 \u2014 targets 9 copper_edge_clearance, unproven.]",
       "reference": {
         "unconnected": 134,
         "shorts": 0,
@@ -740,21 +739,20 @@
       },
       "verdict_vs_reference": "beat",
       "drc": {
-        "unconnected": 119,
+        "unconnected": 115,
         "clearance": 12,
         "shorts": 0,
-        "total": 408,
+        "total": 413,
         "footprint_errors": 0,
-        "copper_edge_clearance": 4,
+        "copper_edge_clearance": 8,
         "drill_out_of_range": 12,
         "hole_clearance": 1,
         "lib_footprint_issues": 143,
         "silk_edge_clearance": 10,
         "silk_over_copper": 81,
         "silk_overlap": 108,
-        "starved_thermal": 35,
-        "track_dangling": 2,
-        "unconnected_items": 119,
+        "starved_thermal": 38,
+        "unconnected_items": 115,
         "unconnected_from": "header"
       },
       "baseline_drc": {
@@ -773,14 +771,14 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "6fc97f3742460b88d3b383f3386f1c79",
-      "finished_utc": "2026-12-17T17:31:00Z"
+      "board_md5": "f6365ef363aaebb7257cdcf0540056a5",
+      "finished_utc": "2026-12-17T23:19:01Z"
     },
     {
       "schema": "imp2-sweep-result/1",
       "board": "imp2",
-      "run_number": 45,
-      "run_id": "50113786535",
+      "run_number": 46,
+      "run_id": "50181284602",
       "family": "i2d",
       "variant": "fr-mp3-finevia",
       "status": "done",
@@ -824,13 +822,12 @@
         "unconnected_items": 283,
         "unconnected_from": "header"
       },
-      "board_md5": "24083de08260348de464261aeb00b64f",
-      "finished_utc": "2026-12-17T17:31:47Z"
+      "board_md5": "ea8fbc15b0ae155929ffebc343508596",
+      "finished_utc": "2026-12-17T23:21:18Z"
     }
   ],
   "beat_reference": [
     "i2a/fr-mp3",
-    "i2a/fr-mp3-edge",
     "i2a/fr-mp3-finevia",
     "i2b/fr-mp3",
     "i2b/fr-mp3-edge",
