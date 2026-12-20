@@ -1,0 +1,62 @@
+{
+  "schema": "imp1-sweep-result/1",
+  "run_number": 51,
+  "run_id": "50583086192",
+  "family": "v18a",
+  "variant": "S05",
+  "status": "blocked",
+  "reason": "baseline-shorts-clearance unc=123 shorts=0 clr=19",
+  "v15_reference": {
+    "unconnected": 15,
+    "shorts": 0,
+    "clearance": 0
+  },
+  "verdict_vs_v15": "no-beat",
+  "drc": {
+    "unconnected": 123,
+    "clearance": 19,
+    "shorts": 0,
+    "total": 532,
+    "footprint_errors": 0,
+    "courtyards_overlap": 27,
+    "hole_clearance": 4,
+    "items_not_allowed": 31,
+    "lib_footprint_issues": 93,
+    "silk_edge_clearance": 27,
+    "silk_over_copper": 76,
+    "silk_overlap": 199,
+    "track_dangling": 47,
+    "unconnected_items": 123,
+    "via_dangling": 9,
+    "unconnected_from": "header"
+  },
+  "baseline_drc": {
+    "unconnected": 123,
+    "clearance": 19,
+    "shorts": 0,
+    "total": 532,
+    "footprint_errors": 0,
+    "courtyards_overlap": 27,
+    "hole_clearance": 4,
+    "items_not_allowed": 31,
+    "lib_footprint_issues": 93,
+    "silk_edge_clearance": 27,
+    "silk_over_copper": 76,
+    "silk_overlap": 199,
+    "track_dangling": 47,
+    "unconnected_items": 123,
+    "via_dangling": 9,
+    "unconnected_from": "header"
+  },
+  "board_md5": "57448bebf1458c584e27e7967ea02de1",
+  "finished_utc": "2026-12-20T04:55:13Z",
+  "cell_state": {
+    "chunks": 0,
+    "stall": 0,
+    "done_phases": [
+      "C-signals"
+    ],
+    "resume_from": "state chunk 0",
+    "checkpoint_ref": "results/v18a/S05-state.json"
+  }
+}
